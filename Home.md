@@ -14,7 +14,7 @@ Adds txid to the set of monitored transactions for the group.
 
 `/api/tsm/addAddress`
 
-parameters: 'groupId`, `address`
+parameters: `groupId`, `address`
 
 Adds an address to a list of group's monitored addresses.
 
@@ -25,6 +25,7 @@ parameters: `groupId`, 'fromPoint' (optional)
 Returns transaction states updated since a certain point. If point is not provided, returns transaction states of all transactions in a group.
 
 Output:
+
       {"lastPoint": 31337,
        "transactionStates": [
          {"txid": ...,
