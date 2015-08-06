@@ -8,7 +8,7 @@ returns `groupId`
 
 `/api/tsm/addTx`
 
-parameters: 'groupId`, `txid`
+parameters: `groupId`, `txid`
 
 Adds txid to the set of monitored transactions for the group.
 
